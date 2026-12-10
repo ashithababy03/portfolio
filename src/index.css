@@ -1,6 +1,21 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 #root {
   padding: 25px 50px;
   margin: 0 auto;
+}
+
+body {
+  background-color: #f1ece7;
+  color: #2b2420;
+  transition:
+    background-color 200ms,
+    color 200ms;
+}
+
+/* Dark mode styles */
+.dark body {
+  background-color: #181412;
+  color: #f1ece7;
 }
