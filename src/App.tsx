@@ -6,7 +6,7 @@ function App() {
   return (
     <>
       <Header />
-      <h1>Portfolio</h1>
+      <main className="flex-1">Portfolio</main>
       <Footer />
     </>
   );
