@@ -2,7 +2,7 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 #root {
-  padding: 25px 50px;
+  padding: 50px;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
